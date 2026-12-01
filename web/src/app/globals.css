@@ -56,3 +56,18 @@ body {
 .animate-media-out {
   animation: media-out 0.9s ease-out forwards;
 }
+
+@keyframes fade-up-card {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up-card 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}

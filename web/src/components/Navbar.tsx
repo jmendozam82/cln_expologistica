@@ -64,6 +64,11 @@ export default function Navbar() {
                 Sponsors
                 <span className={`absolute bottom-0 left-0 h-0.5 bg-orange-500 transition-all duration-300 ${pathname === '/patrocinadores' ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
               </Link>
+              <Link href="/lo-vivido" className={`relative font-bold transition-colors group py-2 inline-flex items-center gap-1.5 ${pathname === '/lo-vivido' ? 'text-cln-900' : 'text-gray-700 hover:text-cln-900'}`}>
+                <span className="h-2 w-2 rounded-full bg-orange-500" />
+                Lo Vivido
+                <span className={`absolute bottom-0 left-0 h-0.5 bg-orange-500 transition-all duration-300 ${pathname === '/lo-vivido' ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
+              </Link>
 
               <Link href="/registro" className="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2.5 rounded-full font-bold shadow-md shadow-orange-500/20 transition-all hover:-translate-y-0.5">
                 Registrarse
@@ -97,6 +102,7 @@ export default function Navbar() {
               <Link href="/agenda" onClick={() => setIsOpen(false)} className="block px-3 py-3 text-base font-bold text-gray-700 hover:text-cln-900 hover:bg-gray-100 rounded-md">Agenda</Link>
               <Link href="/ponentes" onClick={() => setIsOpen(false)} className="block px-3 py-3 text-base font-bold text-gray-700 hover:text-cln-900 hover:bg-gray-100 rounded-md">Speakers</Link>
               <Link href="/patrocinadores" onClick={() => setIsOpen(false)} className="block px-3 py-3 text-base font-bold text-gray-700 hover:text-cln-900 hover:bg-gray-100 rounded-md">Sponsors</Link>
+              <Link href="/lo-vivido" onClick={() => setIsOpen(false)} className="block px-3 py-3 text-base font-bold text-orange-600 hover:text-orange-700 hover:bg-orange-50 rounded-md">Lo Vivido · Galería</Link>
               <Link href="/registro" onClick={() => setIsOpen(false)} className="block px-3 py-3 text-base font-bold text-center text-white bg-orange-500 hover:bg-orange-600 rounded-md mt-4 shadow-md">Registrarse</Link>
             </div>
           </div>
