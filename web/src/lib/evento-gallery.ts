@@ -27,11 +27,11 @@ export interface EventPillarInfo {
 export const EVENT_RECAP_VIDEO_URL =
   "https://nilogistic.com/wp-content/uploads/2026/12/Video-Expo2026.mp4";
 
-export const EVENT_RECAP_POSTER = "/evento/aprender/aprender-05.webp";
+export const EVENT_RECAP_POSTER = "/evento/aprender/aprender-08.webp";
 
 export const HERO_REEL_PREVIEW_PHOTOS = [
-  "/evento/aprender/aprender-05.webp",
-  "/evento/conectar/conectar-06.webp",
+  "/evento/aprender/aprender-08.webp",
+  "/evento/conectar/conectar-13.webp",
   "/evento/compartir/compartir-01.webp",
   "/evento/compartir/compartir-20.webp",
 ];
@@ -59,7 +59,7 @@ export const EVENT_PILLARS: EventPillarInfo[] = [
     accentClass: "from-orange-400 to-amber-500",
     pillClass: "bg-orange-500/15 text-orange-300 border-orange-400/30",
     reelUrl: "https://nilogistic.com/wp-content/uploads/2026/12/Reels-CLN2.mp4",
-    reelPoster: "/evento/conectar/conectar-05.webp",
+    reelPoster: "/evento/conectar/conectar-03.webp",
   },
   {
     id: "compartir",
@@ -76,31 +76,41 @@ export const EVENT_PILLARS: EventPillarInfo[] = [
 ];
 
 export const GALLERY_PHOTOS: EventPhoto[] = [
-  // APRENDER (10)
+  // APRENDER (13)
   { id: "aprender-01", category: "aprender", src: "/evento/aprender/aprender-01.webp", width: 1067, height: 1600, alt: "Aprender · Ponencia en EXPO LOGÍSTICA CLN 2026 (1)" },
-  { id: "aprender-02", category: "aprender", src: "/evento/aprender/aprender-02.webp", width: 1600, height: 1067, alt: "Aprender · Conferencia magistral en salón principal (2)" },
-  { id: "aprender-03", category: "aprender", src: "/evento/aprender/aprender-03.webp", width: 1067, height: 1600, alt: "Aprender · Speaker compartiendo visión logística (3)" },
-  { id: "aprender-04", category: "aprender", src: "/evento/aprender/aprender-04.webp", width: 1600, height: 1067, alt: "Aprender · Auditorio atento durante las sesiones (4)" },
-  { id: "aprender-05", category: "aprender", src: "/evento/aprender/aprender-05.webp", width: 1600, height: 1067, alt: "Aprender · Escenario principal EXPO LOGÍSTICA CLN 2026 (5)" },
-  { id: "aprender-06", category: "aprender", src: "/evento/aprender/aprender-06.webp", width: 1067, height: 1600, alt: "Aprender · Exposición de tendencias Supply Chain (6)" },
-  { id: "aprender-07", category: "aprender", src: "/evento/aprender/aprender-07.webp", width: 1067, height: 1600, alt: "Aprender · Presentación técnica en tarima (7)" },
-  { id: "aprender-08", category: "aprender", src: "/evento/aprender/aprender-08.webp", width: 1067, height: 1600, alt: "Aprender · Intervención de especialista en logística (8)" },
-  { id: "aprender-09", category: "aprender", src: "/evento/aprender/aprender-09.webp", width: 1600, height: 1067, alt: "Aprender · Panel y diálogo con expertos (9)" },
-  { id: "aprender-10", category: "aprender", src: "/evento/aprender/aprender-10.webp", width: 1067, height: 1600, alt: "Aprender · Sesión académica CLN 2026 (10)" },
+  { id: "aprender-02", category: "aprender", src: "/evento/aprender/aprender-02.webp", width: 1067, height: 1600, alt: "Aprender · Exposición de tendencias Supply Chain (2)" },
+  { id: "aprender-03", category: "aprender", src: "/evento/aprender/aprender-03.webp", width: 1067, height: 1600, alt: "Aprender · Speaker en escenario principal (3)" },
+  { id: "aprender-04", category: "aprender", src: "/evento/aprender/aprender-04.webp", width: 1067, height: 1600, alt: "Aprender · Conferencia magistral CLN 2026 (4)" },
+  { id: "aprender-05", category: "aprender", src: "/evento/aprender/aprender-05.webp", width: 1600, height: 1067, alt: "Aprender · Sesión en salón Mombacho (5)" },
+  { id: "aprender-06", category: "aprender", src: "/evento/aprender/aprender-06.webp", width: 1067, height: 1600, alt: "Aprender · Speaker compartiendo visión logística (6)" },
+  { id: "aprender-07", category: "aprender", src: "/evento/aprender/aprender-07.webp", width: 1600, height: 1067, alt: "Aprender · Auditorio atento durante las sesiones (7)" },
+  { id: "aprender-08", category: "aprender", src: "/evento/aprender/aprender-08.webp", width: 1600, height: 1067, alt: "Aprender · Escenario principal EXPO LOGÍSTICA CLN 2026 (8)" },
+  { id: "aprender-09", category: "aprender", src: "/evento/aprender/aprender-09.webp", width: 1067, height: 1600, alt: "Aprender · Presentación técnica en tarima (9)" },
+  { id: "aprender-10", category: "aprender", src: "/evento/aprender/aprender-10.webp", width: 1067, height: 1600, alt: "Aprender · Intervención de especialista en logística (10)" },
+  { id: "aprender-11", category: "aprender", src: "/evento/aprender/aprender-11.webp", width: 1067, height: 1600, alt: "Aprender · Conversatorio con expertos (11)" },
+  { id: "aprender-12", category: "aprender", src: "/evento/aprender/aprender-12.webp", width: 1600, height: 1067, alt: "Aprender · Panel y diálogo con expertos (12)" },
+  { id: "aprender-13", category: "aprender", src: "/evento/aprender/aprender-13.webp", width: 1067, height: 1600, alt: "Aprender · Sesión académica CLN 2026 (13)" },
 
-  // CONECTAR (12)
+  // CONECTAR (19)
   { id: "conectar-01", category: "conectar", src: "/evento/conectar/conectar-01.webp", width: 1600, height: 1067, alt: "Conectar · Networking empresarial en EXPO LOGÍSTICA (1)" },
-  { id: "conectar-02", category: "conectar", src: "/evento/conectar/conectar-02.webp", width: 1600, height: 1067, alt: "Conectar · Encuentro entre líderes y sponsors (2)" },
-  { id: "conectar-03", category: "conectar", src: "/evento/conectar/conectar-03.webp", width: 1600, height: 1067, alt: "Conectar · Zona comercial y stands de soluciones (3)" },
-  { id: "conectar-04", category: "conectar", src: "/evento/conectar/conectar-04.webp", width: 1600, height: 1067, alt: "Conectar · Interacción entre profesionales del sector (4)" },
-  { id: "conectar-05", category: "conectar", src: "/evento/conectar/conectar-05.webp", width: 1067, height: 1600, alt: "Conectar · Conversación en zona de stands (5)" },
-  { id: "conectar-06", category: "conectar", src: "/evento/conectar/conectar-06.webp", width: 1600, height: 1067, alt: "Conectar · Coffee break y networking ejecutivo (6)" },
-  { id: "conectar-07", category: "conectar", src: "/evento/conectar/conectar-07.webp", width: 1600, height: 1067, alt: "Conectar · Alianzas estratégicas CLN 2026 (7)" },
-  { id: "conectar-08", category: "conectar", src: "/evento/conectar/conectar-08.webp", width: 1600, height: 1067, alt: "Conectar · Visitantes recorriendo stands patrocinadores (8)" },
-  { id: "conectar-09", category: "conectar", src: "/evento/conectar/conectar-09.webp", width: 1600, height: 1067, alt: "Conectar · Espacio de vinculación comercial (9)" },
-  { id: "conectar-10", category: "conectar", src: "/evento/conectar/conectar-10.webp", width: 1067, height: 1600, alt: "Conectar · Retrato de asistentes conectando en sala (10)" },
-  { id: "conectar-11", category: "conectar", src: "/evento/conectar/conectar-11.webp", width: 1600, height: 1067, alt: "Conectar · Ecosistema logístico nicaragüense reunido (11)" },
-  { id: "conectar-12", category: "conectar", src: "/evento/conectar/conectar-12.webp", width: 1600, height: 1067, alt: "Conectar · Intercambio de experiencias entre empresas (12)" },
+  { id: "conectar-02", category: "conectar", src: "/evento/conectar/conectar-02.webp", width: 1600, height: 1067, alt: "Conectar · Encuentro en zona comercial (2)" },
+  { id: "conectar-03", category: "conectar", src: "/evento/conectar/conectar-03.webp", width: 1067, height: 1600, alt: "Conectar · Conversación entre líderes logísticos (3)" },
+  { id: "conectar-04", category: "conectar", src: "/evento/conectar/conectar-04.webp", width: 1600, height: 1067, alt: "Conectar · Exhibición y stands de soluciones (4)" },
+  { id: "conectar-05", category: "conectar", src: "/evento/conectar/conectar-05.webp", width: 1600, height: 1067, alt: "Conectar · Interacción con patrocinadores (5)" },
+  { id: "conectar-06", category: "conectar", src: "/evento/conectar/conectar-06.webp", width: 1600, height: 1067, alt: "Conectar · Conexiones comerciales CLN 2026 (6)" },
+  { id: "conectar-07", category: "conectar", src: "/evento/conectar/conectar-07.webp", width: 1067, height: 1600, alt: "Conectar · Atención en stands empresariales (7)" },
+  { id: "conectar-08", category: "conectar", src: "/evento/conectar/conectar-08.webp", width: 1600, height: 1067, alt: "Conectar · Encuentro entre líderes y sponsors (8)" },
+  { id: "conectar-09", category: "conectar", src: "/evento/conectar/conectar-09.webp", width: 1600, height: 1067, alt: "Conectar · Visitantes en sala de exhibición (9)" },
+  { id: "conectar-10", category: "conectar", src: "/evento/conectar/conectar-10.webp", width: 1600, height: 1067, alt: "Conectar · Zona comercial y stands de soluciones (10)" },
+  { id: "conectar-11", category: "conectar", src: "/evento/conectar/conectar-11.webp", width: 1600, height: 1067, alt: "Conectar · Interacción entre profesionales del sector (11)" },
+  { id: "conectar-12", category: "conectar", src: "/evento/conectar/conectar-12.webp", width: 1067, height: 1600, alt: "Conectar · Conversación en zona de stands (12)" },
+  { id: "conectar-13", category: "conectar", src: "/evento/conectar/conectar-13.webp", width: 1600, height: 1067, alt: "Conectar · Coffee break y networking ejecutivo (13)" },
+  { id: "conectar-14", category: "conectar", src: "/evento/conectar/conectar-14.webp", width: 1600, height: 1067, alt: "Conectar · Alianzas estratégicas CLN 2026 (14)" },
+  { id: "conectar-15", category: "conectar", src: "/evento/conectar/conectar-15.webp", width: 1600, height: 1067, alt: "Conectar · Visitantes recorriendo stands patrocinadores (15)" },
+  { id: "conectar-16", category: "conectar", src: "/evento/conectar/conectar-16.webp", width: 1600, height: 1067, alt: "Conectar · Espacio de vinculación comercial (16)" },
+  { id: "conectar-17", category: "conectar", src: "/evento/conectar/conectar-17.webp", width: 1067, height: 1600, alt: "Conectar · Retrato de asistentes conectando en sala (17)" },
+  { id: "conectar-18", category: "conectar", src: "/evento/conectar/conectar-18.webp", width: 1600, height: 1067, alt: "Conectar · Ecosistema logístico nicaragüense reunido (18)" },
+  { id: "conectar-19", category: "conectar", src: "/evento/conectar/conectar-19.webp", width: 1600, height: 1067, alt: "Conectar · Intercambio de experiencias entre empresas (19)" },
 
   // COMPARTIR (20)
   { id: "compartir-01", category: "compartir", src: "/evento/compartir/compartir-01.webp", width: 1600, height: 1067, alt: "Compartir · Experiencia y comunidad #SoyCLN (1)" },

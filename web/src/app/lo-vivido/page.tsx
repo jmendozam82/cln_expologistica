@@ -11,7 +11,7 @@ export const metadata: Metadata = {
       "Video resumen oficial y álbum fotográfico de Aprender, Conectar y Compartir en DoubleTree by Hilton Managua.",
     images: [
       {
-        url: "/evento/aprender/aprender-05.webp",
+        url: "/evento/aprender/aprender-08.webp",
         width: 1600,
         height: 1067,
         alt: "EXPO LOGÍSTICA · CLN · 2026",

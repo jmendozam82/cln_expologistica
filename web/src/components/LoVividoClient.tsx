@@ -109,46 +109,73 @@ export default function LoVividoClient() {
     <div className="flex flex-col w-full bg-gray-50">
       {/* ════════════════════ 1. HERO CON VIDEO DEL EVENTO ════════════════════ */}
       <section className="relative overflow-hidden bg-cln-950 text-white">
-        {/* Luces de fondo */}
-        <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <div className="absolute -top-32 -left-20 h-[420px] w-[420px] rounded-full bg-cln-500/20 blur-3xl" />
-          <div className="absolute -bottom-32 right-0 h-[420px] w-[420px] rounded-full bg-orange-500/15 blur-3xl" />
-        </div>
+        {/* Fondo sutil unificado con las demás páginas (Home / Agenda / Speakers) */}
+        <div className="absolute inset-0 bg-cln-950/70 mix-blend-multiply pointer-events-none" aria-hidden />
+        <div
+          className="absolute inset-0 bg-gradient-to-t from-cln-950 via-transparent to-transparent pointer-events-none"
+          aria-hidden
+        />
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            backgroundImage: "radial-gradient(circle, #fff 1px, transparent 1px)",
+            backgroundSize: "36px 36px",
+            opacity: 0.045,
+          }}
+          aria-hidden
+        />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-16 lg:pb-20">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 lg:pt-20 lg:pb-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            {/* Columna izquierda: Narrativa */}
-            <div className="lg:col-span-5 space-y-6 animate-fade-up">
-              <div className="inline-flex items-center gap-2 rounded-full border border-orange-400/30 bg-orange-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-orange-300">
-                <span className="h-2 w-2 rounded-full bg-orange-400 animate-pulse" />
-                Memoria Oficial · 20 Noviembre 2026
-              </div>
+            {/* Columna izquierda: Tipografía y estilo consistente CLN */}
+            <div className="lg:col-span-5 text-left animate-fade-up">
+              <span className="inline-block py-1 px-3 rounded-full bg-cln-500/20 text-cln-300 border border-cln-500/30 text-sm font-semibold tracking-wider mb-6 backdrop-blur-sm">
+                {EVENT_MOTTO}
+              </span>
 
-              <h1 className="font-heading text-4xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+              <h1 className="font-heading font-extrabold text-white text-4xl md:text-5xl lg:text-6xl leading-tight mb-6">
                 Así vivimos{" "}
-                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cln-300 via-white to-orange-400">
-                  EXPO LOGÍSTICA · CLN
+                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cln-300 to-cln-500">
+                  EXPO LOGÍSTICA · CLN · 2026
                 </span>
               </h1>
 
-              <p className="text-base sm:text-lg text-cln-100 leading-relaxed font-light">
-                Revive los mejores momentos de una jornada histórica en{" "}
-                <strong className="font-semibold text-white">{EVENT_LOCATION}</strong>{" "}
-                que reunió a líderes, empresas y profesionales bajo nuestro lema{" "}
-                <strong className="font-semibold text-orange-300">{EVENT_MOTTO}</strong>.
+              <p className="text-lg md:text-xl text-cln-200 font-light max-w-2xl mb-4 leading-relaxed">
+                Revive los mejores momentos de una jornada inolvidable en{" "}
+                <strong className="font-semibold text-white">{EVENT_LOCATION}</strong>.
               </p>
 
-              {/* Botones de salto rápido por pilar */}
-              <div className="flex flex-wrap gap-2.5 pt-2">
+              <p className="text-sm md:text-base text-cln-300 font-medium max-w-2xl mb-8">
+                Conocimiento de alto nivel, alianzas estratégicas y comunidad logística reunida en un solo lugar.
+              </p>
+
+              <div className="flex flex-col sm:flex-row items-start gap-3.5 mb-6">
+                <a
+                  href="#album-galeria"
+                  className="w-full sm:w-auto inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white px-7 py-3.5 rounded-lg font-bold text-base shadow-lg shadow-orange-500/30 transition-all hover:-translate-y-1"
+                >
+                  Explorar álbum &darr;
+                </a>
+                <a
+                  href="#aprender"
+                  onClick={() => setActiveTab("all")}
+                  className="w-full sm:w-auto inline-flex items-center justify-center bg-transparent hover:bg-white/10 text-white border border-white/30 px-7 py-3.5 rounded-lg font-bold text-base transition-all backdrop-blur-sm"
+                >
+                  Ver pilares ({GALLERY_PHOTOS.length} fotos)
+                </a>
+              </div>
+
+              {/* Accesos rápidos por pilar */}
+              <div className="flex flex-wrap gap-2">
                 {EVENT_PILLARS.map((pillar) => (
                   <a
                     key={pillar.id}
                     href={`#${pillar.id}`}
                     onClick={() => setActiveTab("all")}
-                    className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 hover:bg-white/20 px-4 py-2 text-xs font-bold text-white transition-all hover:-translate-y-0.5"
+                    className="inline-flex items-center gap-2 rounded-full border border-cln-500/30 bg-cln-500/15 hover:bg-cln-500/25 px-3.5 py-1.5 text-xs font-semibold text-cln-200 transition-colors backdrop-blur-sm"
                   >
                     <span>{pillar.badge.split("·")[1]?.trim()}</span>
-                    <span className="rounded-full bg-black/30 px-2 py-0.5 text-[11px] text-orange-300">
+                    <span className="text-cln-300 font-bold">
                       {countByCategory[pillar.id]}
                     </span>
                   </a>
@@ -316,8 +343,6 @@ export default function LoVividoClient() {
       <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-14 space-y-20">
         {visiblePillars.map((pillar, pillarIdx) => {
           const photos = GALLERY_PHOTOS.filter((p) => p.category === pillar.id);
-          const featuredPhotos = photos.slice(0, 12);
-          const overflowPhotos = photos.slice(12);
           const reelOnRight = pillarIdx % 2 === 1;
 
           return (
@@ -349,7 +374,7 @@ export default function LoVividoClient() {
                 </div>
               </div>
 
-              {/* Bloque principal: Reel vertical del pilar + Collage Masonry */}
+              {/* Bloque completo: el Reel permanece sticky hasta el final de la última foto de la sección */}
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                 <div
                   className={`lg:col-span-4 lg:sticky lg:top-40 ${
@@ -370,7 +395,7 @@ export default function LoVividoClient() {
                   }`}
                 >
                   <div className="columns-1 sm:columns-2 gap-4 space-y-4">
-                    {featuredPhotos.map((photo, idx) => (
+                    {photos.map((photo, idx) => (
                       <PhotoCard
                         key={photo.id}
                         photo={photo}
@@ -382,21 +407,6 @@ export default function LoVividoClient() {
                   </div>
                 </div>
               </div>
-
-              {/* Fotografías adicionales (sección Compartir con 20 fotos) */}
-              {overflowPhotos.length > 0 && (
-                <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4 pt-2">
-                  {overflowPhotos.map((photo, idx) => (
-                    <PhotoCard
-                      key={photo.id}
-                      photo={photo}
-                      label={pillar.badge.split("·")[1]?.trim() ?? ""}
-                      delayMs={Math.min(idx * 45, 360)}
-                      onOpen={() => setLightboxPhoto(photo)}
-                    />
-                  ))}
-                </div>
-              )}
             </section>
           );
         })}
