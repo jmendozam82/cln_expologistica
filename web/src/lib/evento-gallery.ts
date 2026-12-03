@@ -25,7 +25,7 @@ export interface EventPillarInfo {
  * URL del video resumen oficial del evento (alojado en nilogistic.com o YouTube/Vimeo).
  */
 export const EVENT_RECAP_VIDEO_URL =
-  "https://nilogistic.com/wp-content/uploads/2026/12/Video-Expo2026.mp4";
+  "https://nilogistic.com/wp-content/uploads/2026/12/Video-Oficial-Expo-CLN-2026.mp4";
 
 export const EVENT_RECAP_POSTER = "/evento/aprender/aprender-08.webp";
 
